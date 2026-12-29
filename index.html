@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Everyday essentials, considered carefully. Discover modern streetwear from Tryio."
+    />
+    <meta name="theme-color" content="#f5f4f0" />
+    <title>Tryio — Wear Your Identity</title>
+    <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;rect width=%22100%22 height=%22100%22 fill=%22%23f5f4f0%22/&gt;&lt;text y=%22.9em%22 font-size=%2280%22 font-family=%22sans-serif%22 font-weight=%22800%22 fill=%22%2320201e%22&gt;T&lt;/text&gt;&lt;/svg&gt;" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Tryio home">TRYIO<span>.</span></a>
+
+      <button class="menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <button class="bag-button icon-button" type="button" aria-label="Open shopping bag" aria-controls="cart-drawer" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5.5 8.5h13l1 12h-15l1-12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M9 9V6a3 3 0 0 1 6 0v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span class="bag-label">Bag</span>
+        <span class="bag-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&amp;fit=crop&amp;w=2200&amp;q=85"
+          alt="A carefully styled streetwear look in a sunlit studio"
+          fetchpriority="high"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span></span> The everyday, redefined</p>
+          <h1 id="hero-title">Wear your<br /><em>identity.</em></h1>
+          <p class="hero-copy">Good clothes. No second thought.<br />Made for all the ways you move.</p>
+          <a class="button button-light" href="#shop">Shop new arrivals <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-note">01 — 06 &nbsp; / &nbsp; YOUR DAILY UNIFORM</p>
+      </section>
+
+      <section class="shop-section section-wrap" id="shop" aria-labelledby="shop-title">
+        <div class="section-topline">
+          <p class="eyebrow">Good things, on repeat</p>
+          <p class="item-total">01 — 06</p>
+        </div>
+        <div class="shop-heading">
+          <div>
+            <h2 id="shop-title">The essentials<span>.</span></h2>
+            <p class="section-subtitle">A little less, a lot better. Pieces made to live in.</p>
+          </div>
+          <div class="filter-list" role="group" aria-label="Filter products by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>06</span></button>
+            <button class="filter-button" type="button" data-filter="tops" aria-pressed="false">Tops</button>
+            <button class="filter-button" type="button" data-filter="bottoms" aria-pressed="false">Bottoms</button>
+            <button class="filter-button" type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+          </div>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <a class="text-link collection-link" id="collections" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="story-section" id="about" aria-labelledby="story-title">
+        <div class="story-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+            alt="Model wearing a relaxed, neutral-toned outfit outdoors"
+            loading="lazy"
+          />
+          <span class="image-caption">A uniform of your own.</span>
+        </div>
+        <div class="story-content">
+          <p class="eyebrow">Less, but with intention</p>
+          <h2 id="story-title">Made for<br />real life<span>.</span></h2>
+          <p class="story-copy">We believe the best things don't ask for attention. They just fit, feel right, and find their way into your everyday.</p>
+          <p class="story-copy">Thoughtful fabrics. Considered details. Easy silhouettes that leave room for you to make them your own. That's the Tryio way.</p>
+          <a class="text-link" href="#shop">A little more about us <span aria-hidden="true">↗</span></a>
+          <div class="story-stamp" aria-hidden="true">T<span>.</span></div>
+        </div>
+      </section>
+
+      <section class="closing-note" aria-label="Tryio philosophy">
+        <p>Wear it well. <span>Wear it your way.</span></p>
+        <span class="closing-mark">TRYIO — EST. 2024</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="wordmark footer-wordmark" href="#home">TRYIO<span>.</span></a>
+          <p>Everyday essentials,<br />considered carefully.</p>
+          <div class="social-links" aria-label="Social media">
+            <a href="https://www.instagram.com/" aria-label="Instagram">ig</a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest">p</a>
+            <a href="https://www.tiktok.com/" aria-label="TikTok">tk</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-label">Explore</p>
+          <a href="#shop">Shop all</a>
+          <a href="#collections">Collections</a>
+          <a href="#about">Our story</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-label">The details</p>
+          <a href="#footer">Shipping &amp; returns</a>
+          <a href="#footer">FAQs</a>
+          <a href="mailto:hello@tryio.example">Get in touch</a>
+        </div>
+        <form class="newsletter" id="newsletter-form">
+          <label class="footer-label" for="newsletter-email">A good email, now and then.</label>
+          <p>New things, thoughtful notes. Never noise.</p>
+          <div class="newsletter-field">
+            <input id="newsletter-email" name="email" type="email" placeholder="Your email address" required autocomplete="email" />
+            <button type="submit" aria-label="Subscribe to newsletter">↗</button>
+          </div>
+          <span class="newsletter-message" aria-live="polite"></span>
+        </form>
+      </div>
+      <div class="footer-bottom" id="footer">
+        <span>© 2025 Tryio Studio</span>
+        <span>Made for everyday.</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <div class="drawer-backdrop" data-close-cart></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true" inert>
+      <div class="drawer-header">
+        <div>
+          <p class="eyebrow">Your good choices</p>
+          <h2 id="cart-title">Your bag <span class="drawer-count">(0)</span></h2>
+        </div>
+        <button class="drawer-close icon-button" type="button" aria-label="Close shopping bag">×</button>
+      </div>
+      <div class="cart-items" aria-live="polite"></div>
+      <div class="cart-empty">
+        <span class="empty-bag-icon" aria-hidden="true">↗</span>
+        <p>Your bag is taking a breather.</p>
+        <a class="text-link" href="#shop" data-close-cart>Find your new favorite <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="cart-footer">
+        <div class="subtotal-row"><span>Subtotal</span><strong>$<span class="subtotal">0.00</span></strong></div>
+        <p>Shipping and taxes calculated at checkout.</p>
+        <button class="button button-dark checkout-button" type="button">Checkout <span aria-hidden="true">↗</span></button>
+        <button class="continue-shopping" type="button" data-close-cart>Keep looking around</button>
+      </div>
+    </aside>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
